@@ -73,7 +73,7 @@ A desktop application developed during my internship at the Milli Majlis of the 
 
 **Technologies:** C#, .NET, Open XML SDK, XML.
 
-[[View Repository](YOUR_LAWEDITOR_REPOSITORY_URL)](https://github.com/AlsuSharapova/LawEditor)
+[View Repository](https://github.com/AlsuSharapova/LawEditor)
 
 ---
 
