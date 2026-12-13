@@ -85,12 +85,10 @@ A desktop application developed during my internship at the Milli Majlis of the 
 
 ---
 
-## 📫 Connect With Me
+## 📫 Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alsu-sharapova-b6632930b/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-AlsuSharapova-181717?style=for-the-badge&logo=github)](https://github.com/AlsuSharapova)
-
----
+- **Email:** [alsusharapova1011@gmail.com](mailto:alsusharapova1011@gmail.com)
+- **LinkedIn:** [linkedin.com/in/alsu-sharapova-b6632930b](https://www.linkedin.com/in/alsu-sharapova-b6632930b/)
+- **GitHub:** [github.com/AlsuSharapova](https://github.com/AlsuSharapova)
 
 ⭐ Thanks for visiting my profile!
