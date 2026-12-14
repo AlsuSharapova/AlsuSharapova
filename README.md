@@ -10,11 +10,9 @@ I enjoy building web applications, working with databases, and learning new tech
 
 ## 👩‍💻 About Me
 
-- 🎓 Bachelor's degree in Computer Science.
-- 💻 Focused on C#, .NET, and ASP.NET Core development.
-- 🏛️ Gained practical software development experience during an internship at the Milli Majlis of the Republic of Azerbaijan.
-- 🗄️ Interested in backend development, databases, and software architecture.
-- 📚 Continuously learning and improving my technical skills.
+- 🎓 Bachelor's degree in Computer Science, Academy of Public Administration under the President of the Republic of Azerbaijan (2022–2026).
+- 🏛️ Software development internship at the Milli Majlis of the Republic of Azerbaijan (February–July 2026).
+- 🔎 Open to Junior .NET Developer roles.
 
 ---
 
@@ -26,6 +24,7 @@ I enjoy building web applications, working with databases, and learning new tech
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![ASP.NET Core MVC](https://img.shields.io/badge/ASP.NET_Core_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core Identity](https://img.shields.io/badge/ASP.NET_Core_Identity-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 **Databases**
 
@@ -33,10 +32,10 @@ I enjoy building web applications, working with databases, and learning new tech
 
 **Additional Technologies**
 
-![ASP.NET Core Identity](https://img.shields.io/badge/ASP.NET_Core_Identity-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![XML](https://img.shields.io/badge/XML-0060AC?style=for-the-badge&logo=xml&logoColor=white)
 ![Open XML SDK](https://img.shields.io/badge/Open_XML_SDK-217346?style=for-the-badge&logo=microsoftword&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+![Brevo](https://img.shields.io/badge/Brevo-0B996E?style=for-the-badge&logo=brevo&logoColor=white)
 
 **Tools**
 
@@ -69,19 +68,11 @@ A task management application with CRUD operations, search, filtering, sorting, 
 ### 📄 LawEditor
 **Word-to-XML Document Editor**
 
-A desktop application developed during my internship at the Milli Majlis of the Republic of Azerbaijan. It processes Word documents, generates structured XML, and provides tools for editing document content.
+An internship project developed at the Milli Majlis of the Republic of Azerbaijan. It processes Word documents, generates structured XML, and provides tools for editing document content.
 
-**Technologies:** C#, .NET, Open XML SDK, XML.
+**Technologies:** C#, .NET 8, WPF, Open XML SDK, XML.
 
 [View Repository](https://github.com/AlsuSharapova/LawEditor)
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AlsuSharapova&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AlsuSharapova&layout=compact&theme=github_dark&hide_border=true)
 
 ---
 
